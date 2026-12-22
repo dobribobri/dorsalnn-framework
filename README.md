@@ -369,8 +369,7 @@ framework/
 │   ├── bootstrap.py         # субъектный бутстрап + BCa + combined CI
 │   └── verify.py            # embed / verify / verify_classifier / classifier_scores
 ├── experiments.py           # сценарные ячейки (данные->эмбеддинги->бутстрап, кэш)
-├── notebooks/               # 4 демо-ноутбука + experiments/ (5 сценарных)
-└── tests/                   # pytest: модульные + согласованность (slow)
+└── notebooks/               # 4 демо-ноутбука + experiments/ (5 сценарных)
 ```
 
 
